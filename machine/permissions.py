@@ -19,11 +19,8 @@ class IsSellerOwnerOrReadOnly(permissions.BasePermission):
         )
 
     def has_object_permission(self, request, view, obj):
-        # Safe methods (GET, HEAD, OPTIONS) are allowed for everyone
         if request.method in permissions.SAFE_METHODS:
             return True
-
-        # Write permissions only for the seller who owns the product
         return obj.seller == request.user and request.user.role == "seller"
 
 

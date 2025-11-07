@@ -1,5 +1,4 @@
 import pytest
-from rest_framework import status
 
 
 @pytest.mark.django_db

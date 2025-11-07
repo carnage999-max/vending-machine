@@ -69,7 +69,6 @@ class Transaction(models.Model):
 
         # Use atomic transaction to prevent race conditions
         with transaction.atomic():
-            # Decrement stock
             product.amount_available -= quantity
             product.save()
 

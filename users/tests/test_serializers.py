@@ -63,9 +63,7 @@ def test_logout_all_rejects_inactive_users(monkeypatch):
     user.is_active = False
     user.save()
     request = factory.post("/logout/all/", {})
-    monkeypatch.setattr(
-        "users.serializers.authenticate", lambda **kwargs: user
-    )
+    monkeypatch.setattr("users.serializers.authenticate", lambda **kwargs: user)
     serializer = LogoutAllSerializer(
         data={"username": user.username, "password": "pass1234"},
         context={"request": request},

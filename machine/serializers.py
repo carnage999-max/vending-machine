@@ -1,6 +1,5 @@
 from rest_framework import serializers
 from .models import Product, Transaction
-from users.models import User
 
 
 class ProductSerializer(serializers.ModelSerializer):

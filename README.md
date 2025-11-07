@@ -73,6 +73,7 @@ The API allows:
 * SimpleJWT (with blacklist)
 * drf-spectacular (for Swagger / ReDoc)
 * pytest, factory_boy, pytest-django (for testing)
+* black (code formatting)
 
 ## Installation
 

@@ -2,7 +2,12 @@ import pytest
 from django.core.exceptions import ValidationError
 
 from machine.models import Product, Transaction
-from tests.factories import BuyerFactory, SellerFactory, ProductFactory, TransactionFactory
+from tests.factories import (
+    BuyerFactory,
+    SellerFactory,
+    ProductFactory,
+    TransactionFactory,
+)
 
 
 @pytest.mark.django_db
