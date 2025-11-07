@@ -1,0 +1,10 @@
+env/
+*.pyc
+__pycache__/
+venv/
+.idea/
+.vscode/
+.DS_Store
+*.sqlite3
+.coverage
+htmlcov/

@@ -1,0 +1,6 @@
+[run]
+omit =
+    manage.py
+    vending_machine/asgi.py
+    vending_machine/wsgi.py
+    */migrations/*
