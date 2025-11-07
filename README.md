@@ -80,8 +80,8 @@ The API allows:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/<your-username>/vending-machine-api.git
-   cd vending-machine-api
+   git clone https://github.com/carnage999-max/vending-machine.git
+   cd vending-machine
    ```
 
 2. Create and activate a virtual environment:
@@ -103,13 +103,7 @@ The API allows:
    python manage.py migrate
    ```
 
-5. Create a superuser (optional):
-
-   ```bash
-   python manage.py createsuperuser
-   ```
-
-6. Run the development server:
+5. Run the development server:
 
    ```bash
    python manage.py runserver
@@ -278,7 +272,5 @@ vending_machine/
    }
    ```
 
-## License
-
-This project is provided as part of a technical evaluation for the GigGap Coding Challenge.
-Use for demonstration, learning, or portfolio purposes is permitted.
+---
+~11011~
